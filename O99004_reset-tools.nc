@@ -1,9 +1,9 @@
 %
 O99004 (Reset Tools)
+(LM 2026)
 (Sets T17-T30 lengths to 10.0)
 (Sets T17-T30 length wear to 0.0)
 (Sets T17-T30 dia wear to 0.0)
-(LM 2026)
 
 #2017 = 10.0 (T17 Length)
 #2018 = 10.0 (T18 Length)

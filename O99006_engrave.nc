@@ -1,26 +1,24 @@
 %
-O99002 (Engrave)
+O99006 (Engrave)
+(LM 2025)
 (General purpose engraving program)
 (Adjust parameters in program below)
-(LM 2025)
+
+#800 = 54 (WORK ZONE)
+#801 = 8 (TOOL NUMBER)
+#802 = 8000 (RPM)
+#803 = 1 (Text lower left corner X)
+#804 = -1 (Text lower left corner Y)
 
 G00 G17 G40 G49 G50 G69 G80 G90
 
-(1. SET TOOL NUMBER: )
-T08 M06
-
-(2. SET WORK ZONE: )
-(3. SET LOWER LEFT CORNER OF TEXT: )
-G00 G90 G54 X2. Y-1.
-
-(4. RPM: )
-S8000 M03
-
-(5. SET H TO MATCH TOOL NUMBER: )
-G43 Z0.05 H22 M08
+T#801 M06
+G00 G90 G#800 X#803 Y#804
+S#802 M03
+G43 Z0.05 H#801 M08
 
 (6. SET ENGRAVING PARAMETERS: )
-G47 E3. F6. I0. J0.125 P0 R0.05 Z-0.004 (ENGRAVE TEST 0.125)
+G47 E3. F6. I0. J0.125 P0 R0.05 Z-0.004 (ENGRAVED TEXT HERE)
 (D - Smoothness level - D1 rough D2 medium D3 finish - default D3)
 (E - Plunge feed rate - units/min)
 (F - Feed rate - units/min)

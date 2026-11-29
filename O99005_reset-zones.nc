@@ -1,8 +1,8 @@
 %
 O99005 (Reset Zones)
+(LM 2026)
 (Sets all work zones to 0)
 (G52, G54-59, G154 P01-99)
-(LM 2026)
 
 (G52)
 #5201 = 0 (X)

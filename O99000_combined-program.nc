@@ -1,8 +1,7 @@
 %
 O99000 (Combined Program)
-
-( ADD M99 BEFORE M30 IN PROGRAMS ) 
-( SET P NUMBERS HERE TO PROGRAMS )
+(Add M99 at the end of individual programs) 
+(Set P numbers below to individual program numbers)
 
 N1 (PROGRAM 1)
 M98 P1262 

@@ -1,8 +1,8 @@
 %
-O99007 (Load)
+O99002 (Load)
+(LM 2026)
 (Set any new tools 17-30 length geometry to 10.0)
 (Run this program to load and probe your tools)
-(LM 2026)
 
 G65 P1. T17. A1.
 G65 P1. T18. A1.
